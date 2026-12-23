@@ -2,7 +2,7 @@
 
 # CarsXE Plugin for OpenAI Codex
 
-Access the full suite of [CarsXE](https://carsxe.com) vehicle data APIs directly from OpenAI Codex — decode VINs, look up license plates, get market values, check history, recalls (VIN, YMM, or batch), YMM options, ownership, liens, OBD codes, and more.
+Access the full suite of [CarsXE](https://carsxe.com) vehicle data APIs directly from OpenAI Codex — decode VINs, look up license plates, get market values, check history, recalls (VIN, YMM, or batch), YMM options, liens, OBD codes, and more.
 
 Codex auto-invokes the right skill based on what you ask. No slash commands to memorize — just describe what you need.
 
@@ -24,7 +24,6 @@ Codex auto-invokes the right skill based on what you ask. No slash commands to m
 | `plate-image-recognition` | Extract a license plate number from a photo ([Vehicle Plate Decoder](https://carsxe.com/vehicle-plate-decoder)) |
 | `year-make-model`         | Look up a vehicle by Year/Make/Model               |
 | `ymm-options`             | List year/make/model/trim/variant options          |
-| `ownership`               | Owner & resident lookup (Enterprise)               |
 | `obd-decoder`             | Decode an OBD-II diagnostic trouble code           |
 
 ## Installation
@@ -78,7 +77,6 @@ Just ask Codex naturally — the matching skill is invoked automatically:
 - _"Decode this international VIN: WF0MXXGBWM8R43240"_ → `international-vin`
 - _"Look up a 2020 Toyota Camry LE"_ → `year-make-model`
 - _"What Toyota models were sold in 2023?"_ → `ymm-options`
-- _"Who is the registered owner of this VIN?"_ → `ownership`
 - _"What does check engine code P0300 mean?"_ → `obd-decoder`
 - _"Extract the VIN from this photo: https://example.com/vin.jpg"_ → `vin-ocr`
 - _"Read the plate in this image: https://example.com/plate.jpg"_ → `plate-image-recognition`
