@@ -20,7 +20,7 @@ jobs:
         run: python3 -m pip install "cryptography<49" --quiet
 
       - name: HOL Plugin Scanner
-        uses: hashgraph-online/ai-plugin-scanner-action@6907377fe3d83dcd305ffd1e885b15911853467b  # v1
+        uses: hashgraph-online/ai-plugin-scanner-action@03e3ce845dda231f2da28b0ce7e46ef660956d22  # v1.2.831
         with:
           plugin_dir: "."
           mode: scan
