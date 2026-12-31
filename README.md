@@ -2,7 +2,7 @@
 
 # CarsXE Plugin for OpenAI Codex
 
-Access the full suite of [CarsXE](https://carsxe.com) vehicle data APIs directly from OpenAI Codex — decode VINs, look up license plates, get market values, check history, recalls (VIN, YMM, or batch), YMM options, liens, OBD codes, and more.
+Access the full suite of [CarsXE](https://carsxe.com) vehicle data APIs directly from OpenAI Codex — decode VINs, look up license plates, get market values, check history, recalls (VIN, YMM, batch, or campaign code), dimensions, cost of ownership, collateral scores, YMM options, liens, OBD codes, and more.
 
 Codex auto-invokes the right skill based on what you ask. No slash commands to memorize — just describe what you need.
 
@@ -18,6 +18,7 @@ Codex auto-invokes the right skill based on what you ask. No slash commands to m
 | `vehicle-recalls`         | Check for open safety recalls by VIN ([Vehicle Recalls](https://carsxe.com/vehicle-recalls)) |
 | `recalls-ymm`             | Check recalls by year/make/model (no VIN) ([Vehicle Recalls](https://carsxe.com/vehicle-recalls)) |
 | `recalls-batch`           | Bulk recalls: submit / status / results / download ([Vehicle Recalls](https://carsxe.com/vehicle-recalls)) |
+| `recalls-campaigns`       | Look up manufacturer recall campaign codes, one or up to 100 — 5 credits per matched code ([Recall Campaign](https://carsxe.com/recalls-campaigns)) |
 | `international-vin`       | Decode international (non-US) VINs ([International VIN Decoder](https://carsxe.com/international-vin-decoder)) |
 | `vin-ocr`                 | Extract a VIN from a photo                          |
 | `lien-theft`              | Check for liens and theft records                  |
@@ -25,6 +26,11 @@ Codex auto-invokes the right skill based on what you ask. No slash commands to m
 | `year-make-model`         | Look up a vehicle by Year/Make/Model               |
 | `ymm-options`             | List year/make/model/trim/variant options          |
 | `obd-decoder`             | Decode an OBD-II diagnostic trouble code           |
+| `vehicle-dimensions`      | Measurements, parking category, and weight class — 2 credits for a VIN, 7 for a US plate |
+| `vehicle-classify`        | The same data from a photo of a US plate — 9 credits |
+| `vehicle-tco`             | Project total cost of ownership — 25 credits. Available on request ([Vehicle TCO](https://carsxe.com/vehicle-tco)) |
+| `collateral-score`        | Score a vehicle as loan collateral. Available on request |
+| `collateral-score-batch`  | Score up to 500 vehicles: submit / status and results. Available on request |
 
 ## Installation
 
@@ -73,6 +79,7 @@ Just ask Codex naturally — the matching skill is invoked automatically:
 - _"Does 1C4JJXR64PW696340 have any open recalls?"_ → `vehicle-recalls`
 - _"Any recalls on a 2023 Toyota Camry?"_ → `recalls-ymm`
 - _"Check recalls for this list of VINs"_ → `recalls-batch`
+- _"What is Volkswagen recall campaign 37M2?"_ → `recalls-campaigns`
 - _"Is this VIN stolen or have a lien? WBAFR7C57CC811956"_ → `lien-theft`
 - _"Decode this international VIN: WF0MXXGBWM8R43240"_ → `international-vin`
 - _"Look up a 2020 Toyota Camry LE"_ → `year-make-model`
@@ -81,6 +88,11 @@ Just ask Codex naturally — the matching skill is invoked automatically:
 - _"Extract the VIN from this photo: https://example.com/vin.jpg"_ → `vin-ocr`
 - _"Read the plate in this image: https://example.com/plate.jpg"_ → `plate-image-recognition`
 - _"Show me photos of a 2019 BMW X5"_ → `vehicle-images`
+- _"Will WBAFR7C57CC811956 fit in a 16-foot garage?"_ → `vehicle-dimensions`
+- _"What weight class is the truck in this plate photo? https://example.com/plate.jpg"_ → `vehicle-classify`
+- _"What does it cost to own WBAFR7C57CC811956 for 5 years? ZIP 20878, 12k miles a year"_ → `vehicle-tco`
+- _"What's the collateral risk of WBAFR7C57CC811956? 42k miles, ZIP 20878, 48-month loan"_ → `collateral-score`
+- _"Score every vehicle in this loan portfolio"_ → `collateral-score-batch`
 
 You can also call a skill explicitly by name with the `@` prefix, e.g. `@vehicle-specs`.
 
@@ -97,6 +109,8 @@ Full CarsXE API docs: [docs.carsxe.com](https://docs.carsxe.com)
 - [Vehicle Images](https://carsxe.com/vehicle-images)
 - [Vehicle Recalls](https://carsxe.com/vehicle-recalls)
 - [Vehicle Market Value](https://carsxe.com/vehicle-market-value)
+- [Recall Campaign](https://carsxe.com/recalls-campaigns)
+- [Vehicle TCO](https://carsxe.com/vehicle-tco)
 
 ## License
 
