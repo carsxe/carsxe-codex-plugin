@@ -1,6 +1,6 @@
 {
   "name": "carsxe",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "CarsXE vehicle data APIs for OpenAI Codex — decode VINs, look up license plates, get market values, history, recalls (VIN, YMM, batch, or campaign code), dimensions, cost of ownership, collateral scores, YMM options, lien and theft, OBD codes, and more.",
   "author": {
     "name": "CarsXE",
